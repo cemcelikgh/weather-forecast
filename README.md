@@ -1,4 +1,4 @@
-# weather_forecast
+# weather-forecast
 Patika Intermediate Frontend Web Development Path Certification Task
 <br>Weather Forecast
 <br>Redux Toolkit, TypeScript, Next.js
